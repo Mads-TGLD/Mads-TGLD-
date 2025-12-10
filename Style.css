@@ -1,0 +1,22 @@
+ style.css
+body {
+margin:0;
+font-family:Arial,sans-serif;
+background:#0d0d0d;
+color:white;
+overflow-x:hidden;
+opacity:0;
+transition:opacity 0.8s ease-in-out;
+}
+body.loaded { opacity:1; }
+header { padding:20px; display:flex; justify-content:space-between; align-items:center; background:#111; border-bottom:1px solid #333; }
+header h1 { margin:0; font-size:28px; letter-spacing:2px; }
+nav a { color:white; text-decoration:none; margin-left:20px; font-size:16px; }
+.section { padding:100px 20px; max-width:1100px; margin:auto; min-height:90vh; }
+.card { background:#141414; padding:30px; border-radius:16px; margin:30px 0; border:1px solid #222; box-shadow:0 0 25px rgba(255,0,0,0.15); transition:transform 0.8s ease-out,opacity 0.8s ease-out; }
+.env-red { background: linear-gradient(135deg, #ff0000, #660000); }
+.env-blue { background: linear-gradient(135deg, #001f3f, #003c7a); }
+.env-green { background: linear-gradient(135deg, #003f1f, #007a3c); }
+.env-purple { background: linear-gradient(135deg, #3f0066, #7a00c8); }
+.slide-left {opacity:0; transform:translateX(-150px);} .slide-right {opacity:0; transform:translateX(150px);} .slide-up {opacity:0; transform:translateY(150px);} .rotate-in {opacity:0; transform:rotate(-20deg) scale(0.7);} .zoom-in {opacity:0; transform:scale(0.5);} .fade-in {opacity:0;} .visible {opacity:1!important; transform:translate(0) scale(1) rotate(0)!important;}
+footer {padding:30px; background:#111; text-align:center; margin-top:50px; color:#aaa;}
